@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lambie – MVP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section id="landing">
+    <img src="lambiemvp logo 1.png" alt="Logo de Lambie" width="400" height="400">
+    <p>Estudia mejor sin sufrir</p>
+    <button onclick="startTest()">Descubre tu método de estudio</button>
+  </section>
+
+  <section id="test" class="hidden">
+    <h2 id="question"></h2>
+    <div id="answers"></div>
+  </section>
+
+  <section id="result" class="hidden">
+    <h2>Tu método ideal es:</h2>
+    <h3 id="method"></h3>
+    <p id="description"></p>
+    <p id="tip"></p>
+    <button id="tryMethodBtn" onclick="tryMethod()">Probar este método ahora</button>
+<div id="practice"></div>
+<button onclick="showEmailBox()">¿Te gustó la página?</button>
+
+<div id="emailBox" class="hidden">
+  <p>
+    Si te gusta Lambie 💜 deja tu correo y te avisaremos
+    del lanzamiento de la página completa con nuevas funciones por descubrir.
+  </p>
+  <input type="email" placeholder="Tu correo electrónico">
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSeG_dOd-BFQd6jB5d26Hngwm9EtvGnP5vLleNvjFnjiBv8lsA/viewform?usp=header" target="_blank">
+  <button>Enviar</button>
+</a>
+
+</div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
